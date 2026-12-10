@@ -2,7 +2,7 @@
   <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNmNuc3o3MW1rYXhxejMxYWFyMW1sbGFnNjFkbXpnOWRkYWRtbGMwciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/JIX9t2j0ZTN9S/giphy.gif" width="150" alt="Pixel Art Hero"/>
   
   <h1>Hi! I'm Jose Emanuel Toro Medina 👾</h1>
-  <p><b>Computer Science Student @ UNAL | Lead Developer @ Tenco S.A. | Undergraduate Researcher @ SIMG</b></p>
+  <p><b>Computer Science Student @ UNAL </b></p>
 </div>
 
 ---
