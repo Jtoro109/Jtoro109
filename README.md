@@ -42,4 +42,30 @@
 ---
 
 ## 🗡️ Featured Quests (Projects)
-- **⚛️ Quantum Circuit Optimization for `secp256k1`:** Built a
+- **⚛️ Quantum Circuit Optimization for `secp256k1`:** Built a reversible affine `secp256k1` point-adder (single-inversion strategy), cutting the Toffoli-count × peak-qubit score by **73.3%** ($10.75 \times 10^9 \rightarrow 2.87 \times 10^9$) while passing all 9,024 random and reversibility tests.
+- **🔐 Hybrid Encryption & Digital Signatures:** Implemented RSA-based key exchange, AES-256-GCM image encryption, and SHA-256 digital signature generation and verification using Python, Cryptography, and SymPy.
+
+---
+
+## 🏆 Player Stats
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Jtoro109&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+</div>
+
+<br>
+
+<div align="center">
+  <h3>🐍 Contributions</h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jtoro109/Jtoro109/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jtoro109/Jtoro109/output/github-contribution-grid-snake.svg">
+    <img alt="Snake Game Contribution Graph" src="https://raw.githubusercontent.com/Jtoro109/Jtoro109/output/github-contribution-grid-snake.svg">
+  </picture>
+  <br>
+</div>
+
+---
+
+## 📬 Save Points (Contact)
+- 💼 [LinkedIn](https://www.linkedin.com/in/jose-emanuel-toro-medina-633b93217/)
+- 📧 [jtorome@unal.edu.co](mailto:jtorome@unal.edu.co)
